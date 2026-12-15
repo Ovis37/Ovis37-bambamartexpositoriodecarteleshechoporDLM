@@ -1,0 +1,69 @@
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+	.galeria {
+		display: grid; 
+		grid-template-columns: 1fr; 
+		gap: 10px; 
+	}
+@media (min-width: 600px) { 
+	.galeria {
+		 grid-template-columns: repeat(2, 1fr);
+	 } 
+} 
+@media (min-width: 900px) {
+	 .galeria {
+		 grid-template-columns: repeat(3, 1fr);
+	 } 
+}
+img { 
+	max-width: 354px; 
+	height:  501px; 
+	display: block; 
+	margin-left: 20%;
+	margin-right: 10%;
+
+} 
+
+.contenedor {
+	width: min(100% - 2rem, 1100px); 
+	margin-inline: auto; 
+
+} 
+
+* {
+	box-sizing: border-box;
+  	margin: 0;
+  	padding: 0;
+}
+
+
+.banner {
+  	min-height: 270px;
+  	padding: 48px 20px;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	text-align: center;
+  	color: #ffffff;
+  	background: #ff0061;
+}
+
+.bannercontenido {
+  	max-width: 640px;
+}
+
+.banner h1 {
+  	font-size: 30px;
+  	margin-bottom: 12px;
+}
+
+.banner p {
+  	font-size: 1.125rem;
+  	margin-bottom: 24px;
+}
+
+.bannerboton:hover {
+  	background-color: #1d4ed8;
+}
